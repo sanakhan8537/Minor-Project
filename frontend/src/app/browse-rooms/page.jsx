@@ -19,24 +19,6 @@ const BrowseRooms = () => {
     fetchRoomData();
   }, []);
 
-
-  // const rooms = [
-  //   {
-  //     id: 1,
-  //     title: "Cozy Room in Delhi",
-  //     location: "Delhi, India",
-  //     price: 1500,
-  //     image: "https://via.placeholder.com/300x200",
-  //   },
-  //   {
-  //     id: 2,
-  //     title: "Luxury Suite in Mumbai",
-  //     location: "Mumbai, India",
-  //     price: 3500,
-  //     image: "https://via.placeholder.com/300x200",
-  //   },
-  // ];
-
   return (
     <div className="bg-gray-50 py-10 min-h-screen">
       <div className="max-w-6xl mx-auto px-4">

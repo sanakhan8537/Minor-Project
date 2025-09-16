@@ -132,22 +132,6 @@ const BrowseRooms = ()=>{
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
         fetchRoomData();
     }, []);
-    // const rooms = [
-    //   {
-    //     id: 1,
-    //     title: "Cozy Room in Delhi",
-    //     location: "Delhi, India",
-    //     price: 1500,
-    //     image: "https://via.placeholder.com/300x200",
-    //   },
-    //   {
-    //     id: 2,
-    //     title: "Luxury Suite in Mumbai",
-    //     location: "Mumbai, India",
-    //     price: 3500,
-    //     image: "https://via.placeholder.com/300x200",
-    //   },
-    // ];
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
         className: "bg-gray-50 py-10 min-h-screen",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -158,7 +142,7 @@ const BrowseRooms = ()=>{
                     children: "Available Rooms"
                 }, void 0, false, {
                     fileName: "[project]/Minor Project/frontend/src/app/browse-rooms/page.jsx",
-                    lineNumber: 43,
+                    lineNumber: 25,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -172,7 +156,7 @@ const BrowseRooms = ()=>{
                                     className: "rounded mb-4"
                                 }, void 0, false, {
                                     fileName: "[project]/Minor Project/frontend/src/app/browse-rooms/page.jsx",
-                                    lineNumber: 47,
+                                    lineNumber: 29,
                                     columnNumber: 15
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -180,7 +164,7 @@ const BrowseRooms = ()=>{
                                     children: room.title
                                 }, void 0, false, {
                                     fileName: "[project]/Minor Project/frontend/src/app/browse-rooms/page.jsx",
-                                    lineNumber: 48,
+                                    lineNumber: 30,
                                     columnNumber: 15
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -188,7 +172,7 @@ const BrowseRooms = ()=>{
                                     children: room.location
                                 }, void 0, false, {
                                     fileName: "[project]/Minor Project/frontend/src/app/browse-rooms/page.jsx",
-                                    lineNumber: 49,
+                                    lineNumber: 31,
                                     columnNumber: 15
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -200,7 +184,7 @@ const BrowseRooms = ()=>{
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/Minor Project/frontend/src/app/browse-rooms/page.jsx",
-                                    lineNumber: 50,
+                                    lineNumber: 32,
                                     columnNumber: 15
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -209,29 +193,29 @@ const BrowseRooms = ()=>{
                                     children: "View Details"
                                 }, void 0, false, {
                                     fileName: "[project]/Minor Project/frontend/src/app/browse-rooms/page.jsx",
-                                    lineNumber: 51,
+                                    lineNumber: 33,
                                     columnNumber: 15
                                 }, ("TURBOPACK compile-time value", void 0))
                             ]
                         }, room.id, true, {
                             fileName: "[project]/Minor Project/frontend/src/app/browse-rooms/page.jsx",
-                            lineNumber: 46,
+                            lineNumber: 28,
                             columnNumber: 13
                         }, ("TURBOPACK compile-time value", void 0)))
                 }, void 0, false, {
                     fileName: "[project]/Minor Project/frontend/src/app/browse-rooms/page.jsx",
-                    lineNumber: 44,
+                    lineNumber: 26,
                     columnNumber: 9
                 }, ("TURBOPACK compile-time value", void 0))
             ]
         }, void 0, true, {
             fileName: "[project]/Minor Project/frontend/src/app/browse-rooms/page.jsx",
-            lineNumber: 42,
+            lineNumber: 24,
             columnNumber: 7
         }, ("TURBOPACK compile-time value", void 0))
     }, void 0, false, {
         fileName: "[project]/Minor Project/frontend/src/app/browse-rooms/page.jsx",
-        lineNumber: 41,
+        lineNumber: 23,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0));
 };

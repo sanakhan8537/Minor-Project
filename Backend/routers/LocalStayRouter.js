@@ -1,6 +1,15 @@
 const express=require("express");
 const LocalStayModel=require("../models/LocalStayModel.js");
 const router=express.Router();
+
+router.get("/rooms",async(req,res)=>{
+    try{
+        const rooms=await LocalStay.find();
+        res.json(rooms);
+    }catch(err){
+        res.status(500).json({error:"Error fetching rooms"});
+    }
+});
 //Add new Local ghar
 router.post("/",async(req,res)=>{
     try{

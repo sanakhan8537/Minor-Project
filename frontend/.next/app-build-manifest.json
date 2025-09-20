@@ -1,39 +1,5 @@
 {
   "pages": {
-    "/_not-found/page": [
-      "static/chunks/8c3b2_next_dist_8971fb1d._.js",
-      "static/chunks/Minor Project_frontend_src_app_favicon_ico_mjs_5a40382d._.js",
-      "static/chunks/[root-of-the-server]__7cacc06b._.css",
-      "static/chunks/Minor Project_frontend_src_app_layout_jsx_89b313f3._.js",
-      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_765f4bdb._.js",
-      "static/chunks/8c3b2_next_dist_compiled_react-dom_c9fb3703._.js",
-      "static/chunks/8c3b2_next_dist_compiled_next-devtools_index_3ea9fd26.js",
-      "static/chunks/8c3b2_next_dist_compiled_2b93cd56._.js",
-      "static/chunks/8c3b2_next_dist_client_3b54f626._.js",
-      "static/chunks/8c3b2_next_dist_80374781._.js",
-      "static/chunks/8c3b2_@swc_helpers_cjs_4ef48ade._.js",
-      "static/chunks/Minor Project_frontend_a0ff3932._.js",
-      "static/chunks/turbopack-Minor Project_frontend_d62a00a1._.js"
-    ],
-    "/browse-rooms/page": [
-      "static/chunks/8c3b2_next_dist_8971fb1d._.js",
-      "static/chunks/Minor Project_frontend_src_app_favicon_ico_mjs_5a40382d._.js",
-      "static/chunks/[root-of-the-server]__7cacc06b._.css",
-      "static/chunks/Minor Project_frontend_src_app_layout_jsx_89b313f3._.js",
-      "static/chunks/8c3b2_next_dist_client_components_builtin_global-error_18d882c7.js",
-      "static/chunks/8c3b2_53083513._.js",
-      "static/chunks/Minor Project_frontend_src_app_browse-rooms_page_jsx_400cadde._.js",
-      "static/chunks/Minor Project_frontend_src_app_browse-rooms_page_jsx_18d882c7._.js",
-      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_765f4bdb._.js",
-      "static/chunks/8c3b2_next_dist_compiled_react-dom_c9fb3703._.js",
-      "static/chunks/8c3b2_next_dist_compiled_next-devtools_index_3ea9fd26.js",
-      "static/chunks/8c3b2_next_dist_compiled_2b93cd56._.js",
-      "static/chunks/8c3b2_next_dist_client_3b54f626._.js",
-      "static/chunks/8c3b2_next_dist_80374781._.js",
-      "static/chunks/8c3b2_@swc_helpers_cjs_4ef48ade._.js",
-      "static/chunks/Minor Project_frontend_a0ff3932._.js",
-      "static/chunks/turbopack-Minor Project_frontend_d62a00a1._.js"
-    ],
     "/page": [
       "static/chunks/8c3b2_next_dist_8971fb1d._.js",
       "static/chunks/Minor Project_frontend_src_app_favicon_ico_mjs_5a40382d._.js",

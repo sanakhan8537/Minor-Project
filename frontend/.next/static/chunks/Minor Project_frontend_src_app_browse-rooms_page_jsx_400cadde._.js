@@ -21,7 +21,7 @@ const BrowseRooms = ()=>{
     const [rooms, setRoomsData] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])([]);
     const fetchRoomData = async ()=>{
         try {
-            const res = await __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].get('http://localhost:5000/rooms');
+            const res = await __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].get('http://localhost:5000/localstay');
             console.log(res.status);
             console.log(res.data);
             setRoomsData(res.data);
@@ -90,7 +90,7 @@ const BrowseRooms = ()=>{
                                     columnNumber: 15
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Minor__Project$2f$frontend$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                    href: "/rooms/".concat(room._id),
+                                    href: "/localstay/".concat(room._id),
                                     className: "inline-block mt-4 text-blue-500 hover:underline",
                                     children: "View Details"
                                 }, void 0, false, {

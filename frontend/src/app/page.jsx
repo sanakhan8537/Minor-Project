@@ -37,7 +37,7 @@ export default function Page() {
             Browse Stays
           </Link>
           <Link
-            href="/add-rooms"
+            href="/add-room"
             className="px-6 py-3 border border-blue-600 text-blue-600 rounded-lg hover:bg-blue-100"
           >
             List Your Home

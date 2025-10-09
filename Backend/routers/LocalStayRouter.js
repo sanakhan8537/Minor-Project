@@ -4,8 +4,8 @@ const router=express.Router();
 
 router.get("/rooms",async(req,res)=>{
     try{
-        const rooms=await LocalStay.find();
-        res.json(rooms);
+        const stays=await LocalStay.find();
+        res.json(stays);
     }catch(err){
         res.status(500).json({error:"Error fetching rooms"});
     }

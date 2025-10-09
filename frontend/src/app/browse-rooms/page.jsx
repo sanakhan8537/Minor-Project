@@ -6,7 +6,7 @@ const BrowseRooms = () => {
   const [rooms, setRoomsData] = useState([]);
   const fetchRoomData = async () => {
     try {
-      const res = await axios.get('http://localhost:5000/rooms');
+      const res = await axios.get('http://localhost:5000/localstay');
       console.log(res.status);
       console.log(res.data);
       setRoomsData(res.data);
@@ -30,7 +30,7 @@ const BrowseRooms = () => {
               <h2 className="text-xl font-semibold">{room.title}</h2>
               <p className="text-gray-600">{room.location}</p>
               <p className="text-blue-600 font-bold mt-2">₹{room.price} / night</p>
-              <Link href={`/rooms/${room._id}`} className="inline-block mt-4 text-blue-500 hover:underline">
+              <Link href={`/localstay/${room._id}`} className="inline-block mt-4 text-blue-500 hover:underline">
                 View Details
               </Link>
             </div>

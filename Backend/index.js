@@ -13,7 +13,7 @@ app.use(cors({
 app.use(express.json());
 
 app.use('/user',UserRouter);
-app.use('/rooms', LocalStayRouter);
+app.use('/localstay', LocalStayRouter);
 
 app.get('/add',(req,res)=>{
     res.send('response from add');
